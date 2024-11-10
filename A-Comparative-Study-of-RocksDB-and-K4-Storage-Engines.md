@@ -9,7 +9,7 @@ This write up presents a comparative analysis of RocksDB and K4, two storage eng
 
 **RocksDB** version 7.8.3-2
 
-**K4** version 2.1.7
+**K4** version 2.1.6
 
 _10000 NUM_OPS_
 
