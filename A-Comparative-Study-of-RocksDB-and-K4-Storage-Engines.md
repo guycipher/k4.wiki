@@ -4,8 +4,7 @@
 This write up presents a comparative analysis of RocksDB and K4, two storage engines based on the Log-Structured Merge (LSM) tree architecture. We examine their respective strengths in terms of read and write performance, concurrency, durability, and ease of integration. Benchmark results and unique features of each engine are discussed to help developers and system architects make an informed choice based on application requirements.
 
 ## Chart for benchmarks
-![k4-bench-graph-v2-1-6](https://github.com/user-attachments/assets/dc612988-191b-476d-b1bb-7e0d87d16467)
-
+![bench-k4-2-1-6-graph](https://github.com/user-attachments/assets/8d9fa601-6418-4b60-8617-b282c6b9b3c9)
 
 ### 1. Introduction
 Storage engines are crucial components in modern data-intensive applications, particularly those requiring high-performance key-value stores for both random and sequential reads and writes. A popular storage engine RocksDB and new storage engine K4, are both optimized for high-speed access and durability. This write up aims to compare these two engines to highlight their performance characteristics, trade-offs, and unique features.
