@@ -13,6 +13,27 @@ This write up presents a comparative analysis of RocksDB and K4, two storage eng
 
 _10000 NUM_OPS_
 
+**System**
+```
+11th Gen Intel(R) Core(TM) i7-11700K @ 3.60GHz UBuntu with WDC WDS500G2B0A-00SM50(HDD)
+-+ssssssssssssssssssyyssss+-         OS: Ubuntu 23.04 x86_64
+.ossssssssssssssssssdMMMNysssso.       Kernel: 6.2.0-39-generic
+/ssssssssssshdmmNNmmyNMMMMhssssss/      Uptime: 9 days, 16 hours, 23 mins
++ssssssssshmydMMMMMMMNddddyssssssss+     Packages: 3141 (dpkg), 29 (snap)
+/sssssssshNMMMyhhyyyyhmNMMMNhssssssss/    Shell: bash 5.2.15
+.ssssssssdMMMNhsssssssssshNMMMdssssssss.   Resolution: 1080x1920, 1920x1080
++sssshhhyNMMNyssssssssssssyNMMMysssssss+   DE: GNOME 44.3
+ossyNMMMNyMMhsssssssssssssshmmmhssssssso   WM: Mutter
+ossyNMMMNyMMhsssssssssssssshmmmhssssssso   WM Theme: Adwaita
++sssshhhyNMMNyssssssssssssyNMMMysssssss+   Theme: Yaru [GTK2/3]
+.ssssssssdMMMNhsssssssssshNMMMdssssssss.   Icons: Yaru [GTK2/3]
+/sssssssshNMMMyhhyyyyhdNMMMNhssssssss/    Terminal: gnome-terminal
++sssssssssdmydMMMMMMMMddddyssssssss+     CPU: 11th Gen Intel i7-11700K (16) @ 4.900GH
+/ssssssssssshdmNNNNmyNMMMMhssssss/      GPU: AMD ATI Radeon RX 5500/5500M / Pro 5500
+.ossssssssssssssssssdMMMNysssso.       GPU: Intel RocketLake-S GT1 [UHD Graphics 75
+-+sssssssssssssssssyyyssss+-         GPU: NVIDIA GeForce GT 730
+`:+ssssssssssssssssss+:`           Memory: 13541MiB / 47928MiB
+```
 ### 1. Introduction
 Storage engines are crucial components in modern data-intensive applications, particularly those requiring high-performance key-value stores for both random and sequential reads and writes. A popular storage engine RocksDB and new storage engine K4, are both optimized for high-speed access and durability. This write up aims to compare these two engines to highlight their performance characteristics, trade-offs, and unique features.
 
