@@ -26,7 +26,7 @@ Both RocksDB and K4 are based on the Log-Structured Merge Tree (LSM) architectur
 * **Optimized for Both Reads and Writes** K4 balances write performance with fast random read access, using an innovative cuckoo filter integrated into SSTables to speed up key lookups.
 * **Custom Cuckoo Filter** The cuckoo filter provides better performance than traditional Bloom filters in terms of false positives and memory usage, leading to faster read operations with fewer disk accesses. The custom sstable filter enables O(P) best case is O(1) searches on equi functions.
 * **Atomic Transactions** Like RocksDB, K4 supports atomic transactions for PUT and DELETE operations, ensuring consistency.
-* **Parallel Compaction** K4 features multi-threaded compaction, which reduces disk I/O during background operations, leading to better read performance and concurrent writes.
+* **Parallel Compaction** K4 features paired and merged multi-threaded compaction, which reduces disk I/O during background operations, leading to better read performance and concurrent writes.
 * **Durability and Recovery** K4 uses Write-Ahead Logging (WAL) for durability, ensuring that all write operations are recorded before being applied, and it offers the ability to recover from WAL logs if SSTables are missing.
 * **TTL Support** K4 supports time-to-live (TTL) for keys, enabling automatic expiry of data after a set duration.  K4 uses a skiplist for the memtable;  On traversals there are check's to tombstone key's if their expired.
 * **Compression Support** Built-in support for compression LZ77 inspired
