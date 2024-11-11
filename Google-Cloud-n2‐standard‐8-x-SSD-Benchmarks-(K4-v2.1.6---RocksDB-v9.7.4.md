@@ -16,7 +16,7 @@ I am still benchmarking RocksDB, I'm not too familiar with how I can set it simi
 Example of how RocksDB is being benched, this is the sequential read test, you can see the threshold is set similarly to K4.
 ```c
 #define DB_PATH "testdb"
-#define NUM_OPS 10000
+#define NUM_OPS 10000000
 
 void benchmark_rocksdb(bool no_sync);
 void benchmark_lmdb();
