@@ -90,3 +90,10 @@ void benchmark_rocksdb(bool no_sync) {
     remove(DB_PATH);
 }
 ```
+
+Above is taking REALLY long.  Not sure why.
+
+To add RocksDB isn't utilizing much CPU for these amount of writes.
+![k4rocksdb](https://github.com/user-attachments/assets/300a6436-4407-483a-8f0d-c679702204a0)
+
+Whereas K4 definitely was. 
